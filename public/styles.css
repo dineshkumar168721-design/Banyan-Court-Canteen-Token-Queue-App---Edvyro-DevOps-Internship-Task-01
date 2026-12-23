@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light dark;
+  --page: #f7f8fc;
+  --surface: #ffffff;
+  --ink: #172033;
+  --muted: #526078;
+  --accent: #2457c5;
+  --border: #dce2ee;
+  --success: #16834a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111827;
+    --surface: #1f2937;
+    --ink: #f3f4f6;
+    --muted: #c2cad7;
+    --accent: #9bb8ff;
+    --border: #3d4a5e;
+    --success: #65d69a;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  line-height: 1.6;
+}
+.container { width: min(900px, calc(100% - 2rem)); margin-inline: auto; }
+.site-header { padding: 3rem 0 2.5rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+h1 { margin: .2rem 0; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; }
+h2 { line-height: 1.2; }
+.intro { max-width: 42rem; color: var(--muted); font-size: 1.1rem; }
+.eyebrow { margin: 0; color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+main { padding-block: 2rem 3rem; }
+section { margin-block: 1.8rem; }
+.status-card, .settings {
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.status-dot { display: inline-block; width: .65rem; height: .65rem; margin-right: .35rem; border-radius: 50%; background: var(--success); }
+.note { color: var(--muted); font-size: .9rem; }
+.steps li { margin-block: .7rem; padding-left: .25rem; }
+dl { margin-bottom: 0; }
+dl div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .55rem; border-top: 1px solid var(--border); }
+dt { color: var(--muted); }
+dd { margin: 0; font-weight: 700; text-align: right; }
+.site-footer { padding: 1.2rem 0; color: var(--muted); border-top: 1px solid var(--border); }
+.skip-link { position: absolute; left: -9999px; top: 1rem; padding: .6rem 1rem; background: var(--surface); color: var(--ink); }
+.skip-link:focus { left: 1rem; z-index: 10; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 540px) {
+  dl div { display: block; }
+  dd { text-align: left; }
+}
