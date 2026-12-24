@@ -2,7 +2,7 @@
   "projectName": "Banyan Court Canteen",
   "tokenPrefix": "BC",
   "averageServiceSeconds": 180,
-  "maxQueueSize": 30,
+  "maxQueueSize": 50,
   "status": "demo",
   "notes": "Sample values for local practice only; not connected to a live canteen."
 }
